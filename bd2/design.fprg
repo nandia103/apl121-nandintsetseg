@@ -1,0 +1,80 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="design"/>
+        <attribute name="authors" value="Owner"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-08 07:17:12 PM"/>
+        <attribute name="created" value="T3duZXI7REVTS1RPUC1KNk4ySUZOOzIwMjYtMTItMDg7MDc6MTA6MTQgUE07Mjg2MQ=="/>
+        <attribute name="edited" value="T3duZXI7REVTS1RPUC1KNk4ySUZOOzIwMjYtMTItMDg7MDc6MTc6MTIgUE07MTsyOTc0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="choice" type="Integer" array="False" size=""/>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <assign variable="n" expression="0"/>
+            <output expression="&quot;&#1060;&#1072;&#1081;&#1083;&#1072;&#1072;&#1089; &quot; &amp; n &amp; &quot; &#1082;&#1072;&#1088;&#1090; &#1091;&#1085;&#1096;&#1083;&#1072;&#1072;.&quot;" newline="True"/>
+            <do expression="choice != 0">
+                <output expression="&quot;1.&#1053;&#1101;&#1084;&#1101;&#1093; 2.&#1061;&#1072;&#1088;&#1091;&#1091;&#1083;&#1072;&#1093; 3.ID &#1093;&#1072;&#1081;&#1093; 4.&#1053;&#1101;&#1088; &#1093;&#1072;&#1081;&#1093; 5.&#1057;&#1091;&#1091;&#1076;&#1072;&#1083; 6.&#1062;&#1101;&#1085;&#1101;&#1075;&#1083;&#1101;&#1093; 7.&#1069;&#1088;&#1101;&#1084;&#1073;&#1101; 8.&#1053;&#1080;&#1081;&#1090; 0.&#1043;&#1072;&#1088;&#1072;&#1093;&quot;" newline="True"/>
+                <input variable="choice"/>
+                <if expression="choice == 1">
+                    <then>
+                        <output expression="&quot;&#1050;&#1072;&#1088;&#1090; &#1085;&#1101;&#1084;&#1101;&#1093;&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="choice == 2">
+                            <then>
+                                <output expression="&quot;&#1041;&#1199;&#1093; &#1082;&#1072;&#1088;&#1090;&#1099;&#1075; &#1093;&#1072;&#1088;&#1091;&#1091;&#1083;&#1072;&#1093;&quot;" newline="True"/>
+                            </then>
+                            <else>
+                                <if expression="choice == 3">
+                                    <then>
+                                        <output expression="&quot;&#1050;&#1072;&#1088;&#1090; &#1093;&#1072;&#1081;&#1093; (ID)&quot;" newline="True"/>
+                                    </then>
+                                    <else>
+                                        <if expression="choice == 4">
+                                            <then>
+                                                <output expression="&quot;&#1050;&#1072;&#1088;&#1090; &#1093;&#1072;&#1081;&#1093; (&#1085;&#1101;&#1088;)&quot;" newline="True"/>
+                                            </then>
+                                            <else>
+                                                <if expression="choice == 5">
+                                                    <then>
+                                                        <output expression="&quot;&#1256;&#1076;&#1088;&#1080;&#1081;&#1085; &#1089;&#1091;&#1091;&#1076;&#1072;&#1083; &#1073;&#1199;&#1088;&#1090;&#1075;&#1101;&#1093;&quot;" newline="True"/>
+                                                    </then>
+                                                    <else>
+                                                        <if expression="choice == 6">
+                                                            <then>
+                                                                <output expression="&quot;&#1050;&#1072;&#1088;&#1090; &#1094;&#1101;&#1085;&#1101;&#1075;&#1083;&#1101;&#1093;&quot;" newline="True"/>
+                                                            </then>
+                                                            <else>
+                                                                <if expression="choice == 7">
+                                                                    <then>
+                                                                        <output expression="&quot;&#1198;&#1083;&#1076;&#1101;&#1075;&#1076;&#1083;&#1101;&#1101;&#1088; &#1101;&#1088;&#1101;&#1084;&#1073;&#1101;&#1083;&#1101;&#1093;&quot;" newline="True"/>
+                                                                    </then>
+                                                                    <else>
+                                                                        <if expression="choice == 8">
+                                                                            <then>
+                                                                                <output expression="&quot;&#1053;&#1080;&#1081;&#1090; &#1199;&#1083;&#1076;&#1101;&#1075;&#1076;&#1101;&#1083; (&#1088;&#1077;&#1082;&#1091;&#1088;&#1089;&#1080;&#1074;)&quot;" newline="True"/>
+                                                                            </then>
+                                                                            <else/>
+                                                                        </if>
+                                                                    </else>
+                                                                </if>
+                                                            </else>
+                                                        </if>
+                                                    </else>
+                                                </if>
+                                            </else>
+                                        </if>
+                                    </else>
+                                </if>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </do>
+            <output expression="&quot;&#1061;&#1072;&#1076;&#1075;&#1072;&#1083;&#1072;&#1075;&#1076;&#1083;&#1072;&#1072;.&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
